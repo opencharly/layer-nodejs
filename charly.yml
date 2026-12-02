@@ -37,9 +37,7 @@ nodejs:
                     - npm
             ubuntu:
                 # Ubuntu 24.04 (noble) apt freezes nodejs at 18.19.1 — too old for the
-                # box's own npm CLIs (firebase requires node >=20; gemini-cli's undici
-                # needs the node>=20 global `File`; oracle's string-width needs the
-                # node>=20 unicode-sets `v` regex flag) AND for the deepseek-harness
+                # box's own npm CLIs (firebase requires node >=20) AND for the deepseek-harness
                 # dsh floor (node >=22.19.0). Install nodejs from NodeSource (node
                 # 22.x): apt prefers its higher version over noble's 18. The base
                 # `package: [nodejs]` (top-level) supplies the package name; this section
