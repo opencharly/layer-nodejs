@@ -46,7 +46,7 @@ cannot self-provide the npm builder.
 - `charly.yml` — the `nodejs:` candy entity (the env vars, the NodeSource repo
   arms, the pnpm download step, the `check:` assertions, and the embedded
   `nodejs-skill:` skill entity).
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — this user overview.
 
 ## Related
